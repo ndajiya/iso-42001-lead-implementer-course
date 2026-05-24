@@ -1,0 +1,719 @@
+// === Module 1: Introduction to Artificial Intelligence and ISO/IEC 42001 ===
+
+What is the primary focus of ISO/IEC 42001?  
+A) Information security management  
+B) Artificial intelligence management systems  
+C) Environmental management systems  
+D) Quality management systems  
+ANSWER: B  
+
+Which of the following best describes Artificial Intelligence as defined in ISO/IEC 42001?  
+A) Systems that perform tasks requiring human intelligence  
+B) Hardware components used in computing  
+C) Manual data processing techniques  
+D) Traditional software programming methods  
+ANSWER: A  
+
+ISO/IEC 42001 is designed to help organizations manage risks related to:  
+A) Financial reporting  
+B) AI system development and deployment  
+C) Employee performance  
+D) Supply chain logistics  
+ANSWER: B  
+
+Which phase is NOT explicitly covered by ISO/IEC 42001 for AI management?  
+A) Design and development  
+B) Deployment and operation  
+C) Marketing and sales  
+D) Monitoring and improvement  
+ANSWER: C  
+
+According to ISO/IEC 42001, what is a key requirement for AI systems to ensure trustworthiness?  
+A) High computational speed  
+B) Transparency and explainability  
+C) Maximum data storage capacity  
+D) Use of proprietary algorithms only  
+ANSWER: B  
+
+What role does risk assessment play in ISO/IEC 42001?  
+A) It is optional depending on the AI application  
+B) It is central to identifying and mitigating AI-related risks  
+C) It focuses only on financial risks  
+D) It is only relevant after AI deployment  
+ANSWER: B  
+
+Which of the following is a fundamental principle emphasized by ISO/IEC 42001 for AI governance?  
+A) Profit maximization  
+B) Ethical and responsible AI use  
+C) Unlimited data collection  
+D) Complete automation without human oversight  
+ANSWER: B  
+
+ISO/IEC 42001 requires organizations to establish which of the following to manage AI systems effectively?  
+A) An AI management system framework  
+B) A traditional IT helpdesk  
+C) A marketing strategy for AI products  
+D) A customer feedback loop only  
+ANSWER: A  
+
+In the context of ISO/IEC 42001, what is meant by “continuous improvement”?  
+A) Periodic updates to AI hardware only  
+B) Ongoing enhancement of AI management processes and controls  
+C) One-time AI system calibration  
+D) Annual financial audits of AI projects  
+ANSWER: B  
+
+Which stakeholder is NOT typically involved in the AI management system as per ISO/IEC 42001?  
+A) AI system developers  
+B) Regulatory authorities  
+C) End-users of AI applications  
+D) External marketing agencies  
+ANSWER: D
+
+// === Module 2: Fundamental Concepts of AIMS and the PDCA Cycle ===
+
+What does AIMS stand for in the context of ISO/IEC 42001?  
+A) Artificial Intelligence Management System  
+B) Asset Integrity Management System  
+C) Automated Information Management System  
+D) Advanced Infrastructure Management System  
+ANSWER: B  
+
+Which phase of the PDCA cycle involves establishing objectives and processes necessary to deliver results?  
+A) Check  
+B) Act  
+C) Plan  
+D) Do  
+ANSWER: C  
+
+In the PDCA cycle, what is the primary purpose of the "Do" phase?  
+A) Monitor and measure processes  
+B) Implement the planned processes  
+C) Take corrective actions  
+D) Define the scope of the management system  
+ANSWER: B  
+
+Which activity is performed during the "Check" phase of the PDCA cycle?  
+A) Implementing process changes  
+B) Conducting internal audits and reviews  
+C) Setting objectives and policies  
+D) Taking corrective and preventive actions  
+ANSWER: B  
+
+What is the main focus of the "Act" phase in the PDCA cycle?  
+A) Planning the management system  
+B) Conducting risk assessments  
+C) Making improvements based on audit results  
+D) Documenting procedures  
+ANSWER: C  
+
+Which of the following best describes the relationship between AIMS and the PDCA cycle?  
+A) AIMS replaces the PDCA cycle for asset management  
+B) PDCA cycle is used to continually improve the AIMS  
+C) PDCA cycle only applies to quality management, not AIMS  
+D) AIMS is a tool for auditing the PDCA cycle  
+ANSWER: B  
+
+In the context of AIMS, what is the significance of "asset integrity"?  
+A) Ensuring assets are insured against damage  
+B) Maintaining assets in a safe, reliable, and efficient condition  
+C) Increasing the market value of assets  
+D) Reducing the number of assets owned  
+ANSWER: B  
+
+Which document typically outlines the objectives and scope of an AIMS implementation?  
+A) Risk assessment report  
+B) Asset management policy  
+C) Corrective action report  
+D) Audit checklist  
+ANSWER: B  
+
+During the "Plan" phase of PDCA in AIMS, which of the following is NOT typically established?  
+A) Asset management objectives  
+B) Risk management strategies  
+C) Corrective actions for nonconformities  
+D) Resource allocation  
+ANSWER: C  
+
+How does the PDCA cycle contribute to continual improvement in an AIMS?  
+A) By setting fixed procedures that never change  
+B) By providing a structured approach to plan, implement, monitor, and improve asset management  
+C) By eliminating the need for audits  
+D) By focusing solely on financial performance of assets  
+ANSWER: B
+
+// === Module 3: Context of the Organization and Leadership (Clauses 4 and 5) ===
+
+What is the primary focus of Clause 4 in ISO/IEC 42001?
+A) Leadership and commitment
+B) Context of the organization
+C) Performance evaluation
+D) Improvement processes
+ANSWER: B
+
+According to Clause 4, which of the following is NOT a requirement when determining the external context of the organization?
+A) Legal and regulatory requirements
+B) Market trends and competition
+C) Employee satisfaction surveys
+D) Technological environment
+ANSWER: C
+
+In Clause 4, what is the purpose of identifying interested parties and their requirements?
+A) To improve internal communication
+B) To ensure compliance with financial regulations
+C) To understand factors that affect the management system
+D) To develop marketing strategies
+ANSWER: C
+
+Which clause specifically addresses the leadership’s role in establishing the quality management system?
+A) Clause 4
+B) Clause 5
+C) Clause 6
+D) Clause 7
+ANSWER: B
+
+According to Clause 5, what is a key responsibility of top management in ISO/IEC 42001?
+A) Conducting internal audits
+B) Ensuring the management system achieves its intended outcomes
+C) Performing risk assessments
+D) Documenting operational procedures
+ANSWER: B
+
+Clause 4 requires organizations to determine the scope of the management system based on which of the following?
+A) The organization’s strategic direction and external/internal issues
+B) The budget allocated for quality management
+C) Employee feedback and suggestions
+D) Customer complaints and returns
+ANSWER: A
+
+What is the significance of leadership commitment as described in Clause 5?
+A) It ensures resources are allocated to marketing
+B) It drives continual improvement and integration of the management system
+C) It delegates all responsibilities to middle management
+D) It focuses solely on financial performance
+ANSWER: B
+
+Which of the following best describes the relationship between Clause 4 and Clause 5?
+A) Clause 4 defines leadership roles, Clause 5 defines organizational context
+B) Clause 4 focuses on organizational context, Clause 5 focuses on leadership and commitment
+C) Clause 4 addresses performance evaluation, Clause 5 addresses operational planning
+D) Clause 4 and Clause 5 both focus on external audits
+ANSWER: B
+
+Under Clause 5, how should top management demonstrate leadership and commitment to the management system?
+A) By reviewing customer complaints monthly
+B) By communicating the importance of effective management and compliance
+C) By delegating responsibilities without oversight
+D) By focusing only on financial outcomes
+ANSWER: B
+
+Which of the following is a key output of the context analysis required in Clause 4?
+A) A documented scope of the management system
+B) A list of employee training needs
+C) A marketing plan for new products
+D) A financial audit report
+ANSWER: A
+
+// === Module 4: Planning and AI Risk Management (Clause 6) ===
+
+What is the primary focus of Clause 6 in ISO/IEC 42001 regarding AI systems?  
+A) Establishing organizational context  
+B) Planning and AI risk management  
+C) Performance evaluation  
+D) Improvement processes  
+ANSWER: B
+
+According to Clause 6, what must an organization determine to effectively plan AI risk management?  
+A) AI system deployment schedule  
+B) Relevant AI-related risks and opportunities  
+C) Marketing strategies for AI products  
+D) User training requirements  
+ANSWER: B
+
+In the context of Clause 6, which document is essential for recording identified AI risks and planned controls?  
+A) AI Risk Register  
+B) AI Development Plan  
+C) AI User Manual  
+D) AI Performance Report  
+ANSWER: A
+
+Clause 6 requires organizations to plan actions to address risks. What is a critical element of these actions?  
+A) Assigning responsibilities and authorities  
+B) Increasing AI system complexity  
+C) Reducing AI system transparency  
+D) Ignoring stakeholder needs  
+ANSWER: A
+
+How does Clause 6 suggest organizations handle opportunities related to AI risk management?  
+A) By ignoring them to focus on risks only  
+B) By planning actions to enhance positive impacts  
+C) By outsourcing all AI development  
+D) By delaying implementation until risks are eliminated  
+ANSWER: B
+
+Which of the following is NOT a requirement under Clause 6 for AI risk management planning?  
+A) Establishing criteria for risk evaluation  
+B) Integrating risk management into business processes  
+C) Developing AI marketing campaigns  
+D) Considering legal and regulatory requirements  
+ANSWER: C
+
+What is the role of “risk acceptance criteria” in Clause 6 planning?  
+A) To define acceptable levels of AI risk for decision-making  
+B) To determine AI system hardware specifications  
+C) To set budget limits for AI projects  
+D) To schedule AI system updates  
+ANSWER: A
+
+Clause 6 emphasizes the importance of considering external and internal issues. Which of these is an example of an external issue?  
+A) Organizational culture  
+B) Regulatory compliance requirements  
+C) Employee skill levels  
+D) Internal communication channels  
+ANSWER: B
+
+When planning AI risk management under Clause 6, what is the significance of stakeholder needs and expectations?  
+A) They are irrelevant to risk planning  
+B) They help identify relevant risks and opportunities  
+C) They only affect marketing strategies  
+D) They delay the risk management process  
+ANSWER: B
+
+What must an organization ensure about planned actions for AI risk management according to Clause 6?  
+A) They are documented, implemented, and monitored for effectiveness  
+B) They are kept confidential from stakeholders  
+C) They focus solely on technological solutions  
+D) They are postponed until after AI deployment  
+ANSWER: A
+
+// === Module 5: Support and Operations (Clauses 7 and 8) ===
+
+What is the primary focus of Clause 7 in ISO/IEC 42001 regarding support?
+A) Establishing operational controls  
+B) Providing necessary resources and competence  
+C) Conducting internal audits  
+D) Managing nonconformities  
+ANSWER: B
+
+Which of the following is NOT a requirement under Clause 7 for organizational support?
+A) Awareness of the information security management system  
+B) Monitoring and measurement of processes  
+C) Ensuring competence of personnel  
+D) Documented information management  
+ANSWER: B
+
+Clause 8 of ISO/IEC 42001 primarily deals with which aspect of the management system?
+A) Support and resource allocation  
+B) Operational planning and control  
+C) Leadership and commitment  
+D) Performance evaluation  
+ANSWER: B
+
+What must an organization establish under Clause 8 to ensure effective operations?
+A) Risk treatment plans  
+B) Operational criteria and controls  
+C) Continual improvement processes  
+D) External audit schedules  
+ANSWER: B
+
+According to Clause 7, what is essential for ensuring personnel competence?
+A) Conducting internal audits  
+B) Providing training and evaluating effectiveness  
+C) Defining the scope of the ISMS  
+D) Performing management reviews  
+ANSWER: B
+
+Which type of documented information is required by Clause 7 to support the operation of the ISMS?
+A) Risk assessment reports  
+B) Records of competence, awareness, and communication  
+C) External audit findings  
+D) Business continuity plans  
+ANSWER: B
+
+Under Clause 8, how should the organization handle changes affecting operations?
+A) Ignore minor changes to avoid disruption  
+B) Plan and control changes to maintain conformity  
+C) Delegate all changes to external consultants  
+D) Only document changes after implementation  
+ANSWER: B
+
+What is the role of monitoring and measurement in Clause 8?
+A) To support leadership commitment  
+B) To evaluate operational performance and effectiveness  
+C) To establish resource requirements  
+D) To define the scope of the ISMS  
+ANSWER: B
+
+Clause 7 requires organizations to ensure awareness of which of the following among personnel?
+A) Information security policies and their contribution to ISMS objectives  
+B) Financial targets of the organization  
+C) External audit schedules  
+D) Customer satisfaction surveys  
+ANSWER: A
+
+Which of the following best describes the purpose of operational controls under Clause 8?
+A) To provide training to employees  
+B) To manage risks and ensure process consistency  
+C) To conduct management reviews  
+D) To maintain documented information  
+ANSWER: B
+
+// === Module 6: AI Lifecycle Controls (Annex A of ISO/IEC 42001) ===
+
+What is the primary purpose of AI lifecycle controls as specified in Annex A of ISO/IEC 42001?  
+A) To ensure continuous improvement of AI models after deployment  
+B) To define the organizational structure for AI governance  
+C) To manage risks and ensure compliance throughout the AI system lifecycle  
+D) To establish marketing strategies for AI products  
+ANSWER: C
+
+Which phase in the AI lifecycle does Annex A emphasize for implementing data quality controls?  
+A) AI system deployment  
+B) AI model training and development  
+C) AI system decommissioning  
+D) AI system monitoring  
+ANSWER: B
+
+According to Annex A of ISO/IEC 42001, what is a key control during the AI model validation phase?  
+A) Ensuring the AI model meets performance and fairness criteria before deployment  
+B) Conducting user training on AI system interfaces  
+C) Documenting the AI system’s business case  
+D) Defining access rights for AI system administrators  
+ANSWER: A
+
+In the context of AI lifecycle controls, what does Annex A recommend for managing AI system updates?  
+A) Updates should be performed without testing to save time  
+B) Updates must be documented and tested to avoid introducing new risks  
+C) Updates are optional and only done when requested by users  
+D) Updates should be outsourced without internal oversight  
+ANSWER: B
+
+What is the role of risk assessment in the AI lifecycle controls outlined in Annex A?  
+A) To identify and mitigate potential harms associated with AI system operation  
+B) To evaluate employee satisfaction with AI tools  
+C) To determine the cost-effectiveness of AI implementation  
+D) To create marketing materials for AI products  
+ANSWER: A
+
+Which control is essential during the AI system deployment phase according to Annex A?  
+A) Conducting a final risk assessment and ensuring compliance with ethical guidelines  
+B) Designing the AI model architecture  
+C) Collecting initial training data  
+D) Archiving outdated AI models without review  
+ANSWER: A
+
+Annex A specifies controls for AI system monitoring. What is a critical activity in this phase?  
+A) Continuously evaluating AI system outputs for accuracy and bias  
+B) Designing user manuals for AI applications  
+C) Developing marketing strategies for AI products  
+D) Defining the AI system’s initial scope  
+ANSWER: A
+
+How does Annex A recommend handling AI system decommissioning?  
+A) Securely archiving data and models while ensuring no residual risks remain  
+B) Immediately deleting all AI-related data without documentation  
+C) Transferring AI system ownership without risk assessment  
+D) Ignoring decommissioning as it is not part of the AI lifecycle  
+ANSWER: A
+
+What type of documentation is required by AI lifecycle controls during AI model training?  
+A) Records of training data sources, preprocessing steps, and model parameters  
+B) Marketing plans for AI product launch  
+C) Employee satisfaction surveys related to AI use  
+D) Financial reports on AI project costs  
+ANSWER: A
+
+Which of the following is a control measure for AI system transparency as per Annex A?  
+A) Providing clear documentation of AI decision-making processes and limitations  
+B) Restricting all AI system information to technical staff only  
+C) Avoiding disclosure of AI system capabilities to end users  
+D) Using proprietary algorithms without explanation  
+ANSWER: A
+
+// === Module 7: Performance Evaluation (Clause 9) ===
+
+What is the primary purpose of Clause 9 in ISO/IEC 42001?
+A) To establish the context of the organization
+B) To conduct performance evaluation of the management system
+C) To define leadership responsibilities
+D) To plan for risk management
+ANSWER: B
+
+Which of the following is a key activity required under Clause 9 for performance evaluation?
+A) Conducting internal audits
+B) Developing the quality policy
+C) Implementing corrective actions
+D) Defining organizational objectives
+ANSWER: A
+
+In ISO/IEC 42001 Clause 9, what is the main objective of monitoring, measurement, analysis, and evaluation?
+A) To identify new business opportunities
+B) To assess the effectiveness of the management system
+C) To allocate resources for training
+D) To establish the organizational structure
+ANSWER: B
+
+How often must management reviews be conducted according to Clause 9 of ISO/IEC 42001?
+A) Only once during initial implementation
+B) At planned intervals
+C) Whenever a nonconformity is detected
+D) Every month without exception
+ANSWER: B
+
+Which of the following is NOT typically an input for management review under Clause 9?
+A) Results of internal audits
+B) Customer feedback
+C) Financial profit reports unrelated to the management system
+D) Performance of external providers
+ANSWER: C
+
+What is the role of internal audits as specified in Clause 9 of ISO/IEC 42001?
+A) To develop new policies
+B) To verify conformity of the management system with requirements
+C) To conduct market analysis
+D) To assign responsibilities
+ANSWER: B
+
+Clause 9 requires organizations to evaluate the effectiveness of actions taken to address what?
+A) Opportunities for improvement
+B) Nonconformities and corrective actions
+C) Employee satisfaction
+D) Supplier performance
+ANSWER: B
+
+Which document is essential to record the results of performance evaluation activities under Clause 9?
+A) Risk assessment report
+B) Management review minutes
+C) Marketing plan
+D) Training schedule
+ANSWER: B
+
+Under Clause 9, what must organizations do with the data collected from monitoring and measurement activities?
+A) Archive it without analysis
+B) Analyze and evaluate it to determine management system performance
+C) Share it only with external auditors
+D) Use it solely for financial reporting
+ANSWER: B
+
+What is a required output of the management review process according to Clause 9?
+A) Updated organizational chart
+B) Decisions and actions related to improvement opportunities
+C) New marketing strategies
+D) Employee job descriptions
+ANSWER: B
+
+// === Module 8: Improvement and Continual Review (Clause 10) ===
+
+What is the primary focus of Clause 10 in ISO/IEC 42001?  
+A) Planning and support  
+B) Improvement and continual review  
+C) Context of the organization  
+D) Leadership and commitment  
+ANSWER: B
+
+Which activity is NOT typically part of continual improvement under Clause 10?  
+A) Corrective actions  
+B) Preventive actions  
+C) Internal audits  
+D) Setting organizational context  
+ANSWER: D
+
+According to Clause 10, what should an organization do when nonconformities are detected?  
+A) Ignore them if they are minor  
+B) Take action to control and correct them  
+C) Report them only during annual reviews  
+D) Delegate responsibility to external auditors  
+ANSWER: B
+
+What is the purpose of corrective action as described in Clause 10?  
+A) To identify potential risks before they occur  
+B) To eliminate the cause of nonconformities to prevent recurrence  
+C) To create new policies for the organization  
+D) To conduct management reviews  
+ANSWER: B
+
+Clause 10 requires organizations to continually improve which of the following?  
+A) Only the documented information  
+B) The effectiveness of the management system  
+C) The financial performance exclusively  
+D) The organizational structure only  
+ANSWER: B
+
+Which process is essential for continual improvement as per Clause 10?  
+A) Context analysis  
+B) Risk assessment  
+C) Monitoring, measurement, analysis, and evaluation  
+D) Resource allocation  
+ANSWER: C
+
+How often must an organization review its improvement actions according to Clause 10?  
+A) Only at the end of the fiscal year  
+B) Periodically, as determined by the organization  
+C) Only when a nonconformity occurs  
+D) Every five years  
+ANSWER: B
+
+What role does management review play in Clause 10?  
+A) It is optional and only for large organizations  
+B) It ensures the ongoing suitability, adequacy, and effectiveness of the management system  
+C) It replaces the need for internal audits  
+D) It focuses solely on financial audits  
+ANSWER: B
+
+Which of the following is a key output of the continual improvement process in Clause 10?  
+A) Updated organizational chart  
+B) Improvement of processes and products  
+C) Hiring new staff  
+D) External certification  
+ANSWER: B
+
+Clause 10 emphasizes the importance of which type of feedback for continual improvement?  
+A) Customer and stakeholder feedback  
+B) Competitor analysis only  
+C) Employee personal opinions unrelated to processes  
+D) Financial forecasts exclusively  
+ANSWER: A
+
+// === Module 9: The AIMS Implementation Roadmap ===
+
+What is the first step in the AIMS Implementation Roadmap for ISO/IEC 42001?
+A) Conducting a gap analysis  
+B) Defining the scope of the AIMS  
+C) Developing the risk treatment plan  
+D) Establishing the AIMS policy  
+ANSWER: B
+
+During the AIMS Implementation Roadmap, what is the primary purpose of the gap analysis?  
+A) To identify the resources needed for implementation  
+B) To compare current practices against ISO/IEC 42001 requirements  
+C) To train personnel on AIMS procedures  
+D) To develop the AIMS documentation  
+ANSWER: B
+
+Which activity in the AIMS Implementation Roadmap directly follows the risk assessment phase?  
+A) Establishing communication protocols  
+B) Implementing risk treatment measures  
+C) Conducting internal audits  
+D) Management review  
+ANSWER: B
+
+In the AIMS Implementation Roadmap, what is the key output of the planning phase?  
+A) AIMS scope statement  
+B) Risk treatment plan  
+C) Training schedule  
+D) Internal audit report  
+ANSWER: B
+
+What role does management review play in the AIMS Implementation Roadmap?  
+A) To approve the AIMS scope and objectives  
+B) To evaluate the effectiveness of the AIMS and drive continual improvement  
+C) To conduct risk assessments  
+D) To develop operational controls  
+ANSWER: B
+
+Which document is essential to establish during the initial stages of the AIMS Implementation Roadmap?  
+A) Risk treatment plan  
+B) AIMS policy  
+C) Internal audit checklist  
+D) Corrective action report  
+ANSWER: B
+
+What is the primary focus of the implementation phase in the AIMS Implementation Roadmap?  
+A) Developing the AIMS policy  
+B) Applying controls and procedures to mitigate identified risks  
+C) Conducting management reviews  
+D) Performing gap analysis  
+ANSWER: B
+
+How often should internal audits be conducted according to the AIMS Implementation Roadmap?  
+A) Only during initial implementation  
+B) Periodically, based on the audit program and risk assessment  
+C) Once every five years  
+D) Only after nonconformities are detected  
+ANSWER: B
+
+What is the significance of corrective actions in the AIMS Implementation Roadmap?  
+A) To document the scope of the AIMS  
+B) To address nonconformities and prevent recurrence  
+C) To establish risk treatment plans  
+D) To conduct management reviews  
+ANSWER: B
+
+Which of the following best describes the continual improvement process in the AIMS Implementation Roadmap?  
+A) A one-time review after implementation  
+B) An ongoing cycle of planning, implementing, monitoring, and improving the AIMS  
+C) A process limited to risk assessment updates  
+D) A procedure to finalize the AIMS documentation  
+ANSWER: B
+
+// === Module 10: Case Studies and Practice Exam ===
+
+In a case study involving the implementation of ISO/IEC 42001, what is the first step in conducting a gap analysis?  
+A) Defining the scope of the management system  
+B) Reviewing existing processes against ISO/IEC 42001 requirements  
+C) Developing an implementation plan  
+D) Conducting internal audits  
+ANSWER: B
+
+During the practice exam, which document is essential to demonstrate compliance with ISO/IEC 42001 requirements in a case study?  
+A) Risk assessment report  
+B) Statement of Applicability  
+C) Management review minutes  
+D) Corrective action log  
+ANSWER: C
+
+In a case study, what is the primary purpose of the management review meeting under ISO/IEC 42001?  
+A) To approve the budget for implementation  
+B) To evaluate the effectiveness of the management system and identify improvements  
+C) To train employees on new procedures  
+D) To conduct internal audits  
+ANSWER: B
+
+Which of the following is a key performance indicator (KPI) used in a case study to measure the effectiveness of ISO/IEC 42001 implementation?  
+A) Number of nonconformities identified during audits  
+B) Total number of employees trained  
+C) Frequency of management meetings  
+D) Number of documents created  
+ANSWER: A
+
+In the practice exam scenario, what is the best approach to handle a nonconformity found during an internal audit?  
+A) Ignore it if it is minor  
+B) Document it and initiate a corrective action process  
+C) Report it only to external auditors  
+D) Delay action until the next management review  
+ANSWER: B
+
+In a case study, which clause of ISO/IEC 42001 focuses on the competence and awareness of personnel involved in the management system?  
+A) Clause 7  
+B) Clause 5  
+C) Clause 8  
+D) Clause 9  
+ANSWER: A
+
+When analyzing a case study, what is the main benefit of performing a risk assessment according to ISO/IEC 42001?  
+A) To increase documentation requirements  
+B) To identify and prioritize risks to the management system’s objectives  
+C) To reduce the number of audits needed  
+D) To assign blame for failures  
+ANSWER: B
+
+In the practice exam, what is the recommended frequency for conducting internal audits as demonstrated in the case studies?  
+A) Annually  
+B) Every five years  
+C) At planned intervals based on risk and importance  
+D) Only when a nonconformity is reported  
+ANSWER: C
+
+According to a case study, what role does top management play in the successful implementation of ISO/IEC 42001?  
+A) Delegating all responsibilities to middle management  
+B) Providing leadership and commitment to the management system  
+C) Conducting all internal audits personally  
+D) Approving only the budget without involvement in the process  
+ANSWER: B
+
+In the practice exam case study, which document provides evidence of continual improvement in the ISO/IEC 42001 management system?  
+A) Corrective and preventive action records  
+B) Employee training schedules  
+C) Organizational chart  
+D) External audit reports  
+ANSWER: A
